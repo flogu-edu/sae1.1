@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "utils/clearScreen.h"
 
-#include "minigames/pow_n/pow_n.hpp"
+#include "minigames/pow_n/pow_n.h"
 #include "minigames/wordle/wordle.h"
 #include "minigames/pendu/pendu.h"
 #include "minigames/snake/snake.h"
