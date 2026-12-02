@@ -69,6 +69,10 @@ bool chooseGame(int gameNb) {
     case 6:
         blackjack();
         return true;
+
+    case 7:
+        poke_battle();
+        return true;
     
     default:
         return true;
