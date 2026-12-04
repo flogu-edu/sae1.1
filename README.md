@@ -14,4 +14,4 @@
 ### Windows 
     .\bin\Debug\SAE1.1.exe
 ### Linux 
-    .\bin\Debug\SAE1.1.out
+    .\bin\SAE1.1.out
