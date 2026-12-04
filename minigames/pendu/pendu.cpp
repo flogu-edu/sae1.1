@@ -174,7 +174,7 @@ void pendu() {
     displayFailures(fails);
     displayPendu(userWord);
 
-    while (!checkSuccess(userWord) && failsNb < 7) {
+    while (!checkSuccess(userWord) && failsNb < 6) {
         userInput = getUserInput();
         check(userInput, word, userWord, failsNb, fails);
         clearScreen();
