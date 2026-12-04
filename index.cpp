@@ -9,6 +9,10 @@
 #include "minigames/blackjack/blackjack.h"
 #include "minigames/tictacstack/tictacstack.h"
 
+#ifdef _WIN32
+#include "minigames/2048/2048.h"
+#endif
+
 void displayMenu(std::string games[], int nbGames);
 int menuInput(std::string games[], int nbGames);
 
@@ -69,6 +73,12 @@ bool chooseGame(int gameNb) {
     case 6:
         blackjack();
         return true;
+
+    #ifdef _WIN32
+    case 7:
+        partie();
+        return true;
+    #endif
     
     default:
         return true;

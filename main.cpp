@@ -4,7 +4,7 @@
 #include "./index.h"
 
 int main() {
-    const int nbGame = 7;
+    const int nbGame = 8;
     std::string games[] = {
         "Exit",
         "Pow n",
@@ -12,7 +12,8 @@ int main() {
         "Wordle",
         "Pendu",
         "Snake",
-        "BlackJack"
+        "BlackJack",
+        "2048"
     };
 
     bool continueMenu = true;
