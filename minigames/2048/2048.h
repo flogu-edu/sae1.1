@@ -13,7 +13,7 @@
 #include "victoire.h"
 #include "defaite.h"
 
-int main(){
+int partie(){
     int tab[4][4];
     int score = 0 ;
     int touche = 0 ;
