@@ -1,3 +1,4 @@
+#include <cctype>
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
@@ -42,6 +43,11 @@ std::string getUserWord() {
             isValidEntry = true;
         }
     }
+
+    for(unsigned int i = 0; i < userWord.length(); i++) {
+        userWord[i] = std::toupper(userWord[i]);
+    }
+
     return userWord;
 }
 
@@ -90,63 +96,63 @@ void wordle() {
     srand(time(0));
 
     std::string wordList[] = {
-        "hello",
-        "world",
-        "apple",
-        "house",
-        "water",
-        "chair",
-        "table",
-        "bread",
-        "light",
-        "night",
-        "green",
-        "black",
-        "white",
-        "smile",
-        "happy",
-        "music",
-        "piano",
-        "beach",
-        "cloud",
-        "dream",
-        "plant",
-        "stone",
-        "flame",
-        "grape",
-        "lemon",
-        "peach",
-        "snake",
-        "tiger",
-        "horse",
-        "sheep",
-        "mouse",
-        "train",
-        "plane",
-        "truck",
-        "river",
-        "ocean",
-        "earth",
-        "space",
-        "heart",
-        "brain",
-        "clock",
-        "phone",
-        "water",
-        "candy",
-        "pizza",
-        "cream",
-        "bread",
-        "dance",
-        "laugh",
-        "write",
-        "trump",
-        "gayyy"
+    "HELLO",
+    "WORLD",
+    "APPLE",
+    "HOUSE",
+    "WATER",
+    "CHAIR",
+    "TABLE",
+    "BREAD",
+    "LIGHT",
+    "NIGHT",
+    "GREEN",
+    "BLACK",
+    "WHITE",
+    "SMILE",
+    "HAPPY",
+    "MUSIC",
+    "PIANO",
+    "BEACH",
+    "CLOUD",
+    "DREAM",
+    "PLANT",
+    "STONE",
+    "FLAME",
+    "GRAPE",
+    "LEMON",
+    "PEACH",
+    "SNAKE",
+    "TIGER",
+    "HORSE",
+    "SHEEP",
+    "MOUSE",
+    "TRAIN",
+    "PLANE",
+    "TRUCK",
+    "RIVER",
+    "OCEAN",
+    "EARTH",
+    "SPACE",
+    "HEART",
+    "BRAIN",
+    "CLOCK",
+    "PHONE",
+    "WATER",
+    "CANDY",
+    "PIZZA",
+    "CREAM",
+    "BREAD",
+    "DANCE",
+    "LAUGH",
+    "WRITE",
+    "TRUMP",
+    "GAYYY"
     };
     int wordNb = 51;
 
     std::string chosenWord = getRandomWord(wordList, wordNb);
-    
+
     std::string letters[5][5];
     int status[5][5];
     
