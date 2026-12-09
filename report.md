@@ -1,4 +1,4 @@
-# Intro 
+## Intro 
 
 Le but de cette SAE est de créer une bibliothèque de jeu en C++. 
 
@@ -21,7 +21,6 @@ Un mot est choisi aléatoirement parmi un tableau de string
 
 ### Pow_n (puissance n)
 
-#### Principe
 Pow_n est un simple jeu de puissance 4. Au lancement, le joueur choisit le nombre de colonnes `c`. La grille fait alors `c - 2` lignes et il faut aligner `c - 2` pions pour gagner.
 
 #### Fonctionnement
@@ -36,7 +35,6 @@ Le nombre de colonnes est lu directement avec `cin >> columns`, sans vérificati
 
 ### Blackjack
 
-#### Principe
 Le joueur affronte le croupier (dealer). Le but est d'avoir une main plus proche de 21 que celle du croupier, sans dépasser 21.
 
 #### Fonctionnement
