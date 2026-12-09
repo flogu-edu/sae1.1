@@ -17,7 +17,26 @@ Le jeu repose sur deux tableaux, un tableau de string pour stocker les inputs de
 
 Une première fonction permet d'initialiser le jeu (clearWordle). Elle permet de mettre toutes les lettres du tableau de string à "-" et tous les status à inexistant. 
 
-Un mot est choisi aléatoirement parmi un tableau de string 
+Un mot est choisi aléatoirement parmi un tableau de string (de 5 lettres).
+
+Une fois le jeu lancé :
+- Le programme récupère l'input de l'utilisateur, verifie si l'input est valide.
+- Il vérifie si la lettre est valide, présente ou invalide avec `checkWord`. La fonction utilise deux boucles `for` qui modifient le tableau contenant le status des lettres.
+- L'ecran est effacé avec `clearScreen`
+- Le jeu est a nouveau réaffiché avec `displayWordle` qui parcours les deux tableaux et affiche les lettres de la bonne couleur en utilisant les séquences ANSI
+- Il revérifie si le joueur a gagné a perdu
+
+Si la boucle prend fin, on affiche si le joueur a gagné ou perdu.
+
+### Pendu
+Le jeu utilise une chaine de caractères pour stocker le mot à trouver, une autre chaine de caractères pour stocker le mot de l'utilisateur, une chaine de caractères pour stocker les tentatives de l'utilisateur.
+
+Lors de l'initialisation du jeu, un mot aléatoire est choisi dans un tableau de string avec `getRandomWord`, les tentatives et le mot de l'utilisateur sont vidés. `init` permet de mettre autant de '_' dans le mot de l'utilisateur que le nombre de lettres dans le mot choisi aléatoirement.
+
+Une fois le jeu lancé, tant que l'utilisateur n'a pas gagné et qu'il n'a pas atteint le nombre d'essais :
+- On récupère l'input de l'utilisateur (mis en majuscule)
+- On parcours la chaine de caractères du mot a deviner pour vérifier si la lettre choisie est présente dans le mot. Si la lettre n'est pas présente, on l'ajoute aux essais.
+- On efface l'écran et on affiche le pendu. Pour afficher le dessin du pendu, on utilise `R"()"` pour facilement écrire un ASCII art.
 
 ### Pow_n (puissance n)
 
